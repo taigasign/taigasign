@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @taigasign
-- 👀 I’m interested in Python
-- 🌱 I’m currently learning Python
-- 💞️ I’m looking to collaborate on a job
+- 👀 I’m interested in the Koran
+- 🌱 I’m currently learning Arabic
+- 💞️ I’m looking to submit to God
 - 📫 How to reach me here as Hanif
 
 <!---
